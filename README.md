@@ -1,7 +1,7 @@
 <!-- Cabecera animada con capsule-render -->
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&theme=tokyonight&height=180&section=header&text=aalcondev&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20DIY%20%26%20Automation&descAlignY=60&descAlign=50" alt="Header banner" />
-</p>
+</p> -->
 
 <!-- Texto animado máquina de escribir -->
 <p align="center">
@@ -55,13 +55,13 @@
 </p>
 
 <!-- Animación tipo Snake sobre el historial de contribuciones -->
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aalcondev/aalcondev/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aalcondev/aalcondev/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/aalcondev/aalcondev/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
+</p> -->
 
 ---
 
@@ -71,10 +71,7 @@
   <a href="https://github.com/aalcondev">
     <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/TU-USUARIO">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:tu-email@ejemplo.com">
+  <a href="mailto:aalcon.dev@gmail.com.com">
     <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
