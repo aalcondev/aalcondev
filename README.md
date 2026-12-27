@@ -1,95 +1,80 @@
-### Hi there 👋
-
-<!--
-**aalcondev/aalcondev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!-- Banner superior con texto animado -->
+<!-- Cabecera animada con capsule-render -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Hola%2C+soy+aalcondev+%F0%9F%91%8B;Desarrollador+de+Software;Construyendo+ideas+en+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&theme=tokyonight&height=180&section=header&text=aalcondev&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20DIY%20%26%20Automation&descAlignY=60&descAlign=50" alt="Header banner" />
 </p>
 
-<!-- Subtítulo / Badges de perfil -->
+<!-- Texto animado máquina de escribir -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Hola%2C+soy+aalcondev+%F0%9F%91%8B;Automatizaci%C3%B3n%2C+c%C3%B3digo+y+sistemas+en+marcha+%E2%9A%A1;Construyendo+proyectos+reales+en+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<!-- Badges de estado y visitas -->
 <p align="center">
   <a href="https://github.com/aalcondev">
-    <img src="https://komarev.com/ghpvc/?username=aalcondev&label=Visitas&color=0e75b6&style=flat-square" alt="Visitas" />
+    <img src="https://komarev.com/ghpvc/?username=aalcondev&label=Visitas&color=0284c7&style=for-the-badge" alt="Visitas" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Desarrollo%20de%20Software-2F80ED?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Open%20to-Colaboraciones-27AE60?style=flat-square" alt="Open to collaborate" />
+  <img src="https://img.shields.io/badge/Status-Active-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/Focus-Dev%20%26%20Hardware-6366f1?style=for-the-badge" alt="Focus" />
 </p>
 
 ---
 
-### 👨‍💻 Sobre mí
+## 👨‍💻 Sobre mí
 
-- 🔭 Actualmente trabajando en **[Nombre de tu proyecto actual]**
-- 🌱 Aprendiendo más sobre **[Tecnología o tema que estés aprendiendo]**
-- 💬 Pregúntame sobre **[Tus puntos fuertes, ej: Python, JS, Web, etc.]**
-- ⚡ Dato curioso: **[Algo breve y personal sobre ti]**
-
----
-
-### 🛠️ Tech Stack
-
-**Lenguajes**
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-**Frameworks y Herramientas**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
+- 🔭 Trabajando en **automatización de redes y scripts de infraestructura**
+- 🌱 Explorando **protocolos de red, Docker y sistemas embebidos**
+- 🛠️ Combino **software, redes y electrónica** en proyectos prácticos
+- ⚡ Dato rápido: **prefiero un buen script de bash a una interfaz gráfica**
 
 ---
 
-### 📊 Estadísticas de GitHub
+## 🛠️ Tech Stack
+
+### Lenguajes
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aalcondev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalcondev&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,bash,yaml&perline=7" alt="Languages" />
 </p>
+
+### Frameworks, Herramientas e Infraestructura
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,git,github,vscode,linux,docker&perline=7" alt="Tools" />
+</p>
+
+---
+
+## 📈 Actividad
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aalcondev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aalcondev&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+</p>
 
-### 📬 Conecta conmigo
-
-<p align="left">
-  <a href="https://linkedin.com/in/TU-USUARIO" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:tu-email@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://tu-portafolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+<!-- Animación tipo Snake sobre el historial de contribuciones -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aalcondev/aalcondev/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aalcondev/aalcondev/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/aalcondev/aalcondev/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
 
+## 📬 Conecta conmigo
+
 <p align="center">
-  <i>Si te gusta mi trabajo, ¡no dudes en dejar una ⭐ en mis repositorios!</i>
+  <a href="https://github.com/aalcondev">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/TU-USUARIO">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tu-email@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
